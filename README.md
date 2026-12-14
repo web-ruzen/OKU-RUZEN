@@ -31,7 +31,7 @@ OKU-RUZEN is a portable, read-only computer auditing and diagnostic system desig
 
 Clone the repository:
 
-    git clone https://github.com/YOUR-USERNAME/OKU-RUZEN.git
+    git clone https://github.com/web-ruzen/OKU-RUZEN.git
 
 Enter the project directory:
 
